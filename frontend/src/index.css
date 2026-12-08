@@ -276,6 +276,198 @@ h1 {
   margin: 1rem 0;
 }
 
+/* Booking form */
+.book-section {
+  max-width: 560px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.estimate-banner {
+  margin: 0;
+  padding: 0.75rem 0.875rem;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+/* My parcels page */
+.parcels-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  min-width: 190px;
+}
+
+.filter-group label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.filter-group select {
+  padding: 0.5625rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.filter-group select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.parcel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+/* Parcel card */
+.parcel-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.parcel-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.parcel-id-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+}
+
+.parcel-tracking {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-all;
+}
+
+.express-tag {
+  display: inline-block;
+  padding: 0.125rem 0.4375rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background-color: var(--surface);
+}
+
+/* Status pills (soft background, darker text, no gradients) */
+.status-pill {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pill-blue {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.pill-orange {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+
+.pill-purple {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+}
+
+.pill-green {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.pill-grey {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.parcel-details {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.875rem;
+}
+
+.parcel-detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.parcel-detail-row dt {
+  color: var(--muted);
+}
+
+.parcel-detail-row dd {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text);
+  text-align: right;
+}
+
+.parcel-actions {
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+
+.btn-danger-outline {
+  background-color: var(--surface);
+  color: var(--error);
+  border-color: var(--error);
+  padding: 0.4375rem 0.875rem;
+  font-size: 0.875rem;
+}
+
+.btn-danger-outline:hover:not(:disabled) {
+  background-color: #fef2f2;
+}
+
+.btn-danger-outline:focus-visible {
+  outline: 2px solid var(--error);
+  outline-offset: 2px;
+}
+
 @media (max-width: 600px) {
   .navbar-inner {
     padding: 0.75rem 1rem;
@@ -296,5 +488,13 @@ h1 {
 
   .card {
     padding: 1.125rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-group {
+    width: 100%;
   }
 }
