@@ -52,9 +52,9 @@ The API models distinct domain resources (`/api/v1/auth/...`, `/api/v1/hubs`, `/
 | Build | Main JS Bundle (Raw) | Main JS Bundle (Gzip) |
 | --- | --- | --- |
 | Before lazy loading | 329.19 kB | 106.51 kB |
-| After lazy loading | 330.70 kB | 107.20 kB |
+| After lazy loading | 330.74 kB | 107.22 kB |
 
-Separate lazy chunk produced: `dist/assets/AgentPanel-CPIBgFz7.js` (`0.47 kB` raw, `0.27 kB` gzip).
+Separate lazy chunk produced: `dist/assets/AgentPanel-7EG-me54.js` (`4.72 kB` raw, `1.58 kB` gzip).
 
 ## Cache timing table
 

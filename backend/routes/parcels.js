@@ -54,6 +54,19 @@ router.post('/', authGuard, authorize('customer'), validateParcel, async (req, r
   }
 });
 
+// GET /api/v1/parcels - agent only, list all parcels newest first
+router.get('/', authGuard, authorize('agent'), async (req, res, next) => {
+  try {
+    const parcels = await Parcel.find()
+      .sort({ createdAt: -1 })
+      .populate('originHubId', 'name city')
+      .populate('customerId', 'name email');
+    res.json({ success: true, count: parcels.length, data: parcels });
+  } catch (err) {
+    next(err);
+  }
+});
+
 // GET /api/v1/parcels/my - logged-in customer's parcels, newest first
 router.get('/my', authGuard, authorize('customer'), async (req, res, next) => {
   try {
@@ -112,7 +125,10 @@ router.patch('/:id/status', authGuard, authorize('agent'), async (req, res, next
 
     parcel.status = status;
     await parcel.save();
-    await parcel.populate('originHubId', 'name city');
+    await parcel.populate([
+      { path: 'originHubId', select: 'name city' },
+      { path: 'customerId', select: 'name email' },
+    ]);
 
     res.json({ success: true, data: parcel });
   } catch (err) {

@@ -468,6 +468,68 @@ h1 {
   outline-offset: 2px;
 }
 
+.btn-outline:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Agent panel */
+.agent-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.agent-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.agent-block .parcels-header {
+  margin-bottom: 0;
+}
+
+.section-heading {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.agent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.agent-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  flex-wrap: wrap;
+}
+
+.agent-row-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.agent-row-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.agent-row-meta {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
 @media (max-width: 600px) {
   .navbar-inner {
     padding: 0.75rem 1rem;
