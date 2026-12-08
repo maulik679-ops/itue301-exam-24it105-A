@@ -1,16 +1,13 @@
 {
-  "name": "backend",
+  "name": "swiftparcel-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "SwiftParcel courier booking and tracking API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
